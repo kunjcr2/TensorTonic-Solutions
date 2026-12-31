@@ -30,7 +30,7 @@ def solve(x: torch.Tensor, mean_out: torch.Tensor, var_out: torch.Tensor) -> Non
     n = x.numel()
     sum_buf = torch.zeros(1, device='cuda', dtype=torch.float64)
     sumsq_buf = torch.zeros(1, device='cuda', dtype=torch.float64)
-    BLOCK_SIZE = 2048
+    BLOCK_SIZE = 4096
     grid = ((n + BLOCK_SIZE - 1) // BLOCK_SIZE,)
     mean_var_kernel[grid](x, sum_buf, sumsq_buf, n, BLOCK_SIZE=BLOCK_SIZE)
     mean_delta = sum_buf / n
