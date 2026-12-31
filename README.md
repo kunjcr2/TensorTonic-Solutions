@@ -26,6 +26,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [GELU](https://www.tensortonic.com/problems/triton-gelu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement exact GELU activation in Triton with device error-function math and masked contiguous tiles. |
 | [ReLU](https://www.tensortonic.com/problems/triton-relu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement ReLU activation in Triton with contiguous program tiles, branch-free rectification, and masked tails. |
 | [SiLU](https://www.tensortonic.com/problems/triton-silu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement fused SiLU or Swish activation in Triton with contiguous tiles, sigmoid weighting, and masked tails. |
+| [Vector Sum Reduction](https://www.tensortonic.com/problems/triton-sum?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement tiled vector sum reduction in Triton with register partials, atomic accumulation, and masked tail lanes. |
 | [Vector Addition](https://www.tensortonic.com/problems/triton-vector-addition?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement elementwise vector addition in Triton with contiguous program tiles and safe masking for partial tails. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/kunjcr2?utm_source=github&utm_medium=community&utm_campaign=solutions)
