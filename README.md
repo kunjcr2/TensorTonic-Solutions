@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Triton Row-Wise Softmax](https://www.tensortonic.com/problems/cs336-l06-triton-row-softmax?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement stable row-wise softmax in Triton for padded CUDA rows, partial tiles, and float32, float16, or bfloat16 data. |
 | [Fused Multiply-Add](https://www.tensortonic.com/problems/triton-fused-multiply-add?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a Triton fused multiply-add kernel with contiguous tiles, hardware FMA, and masked tail handling. |
 | [GELU](https://www.tensortonic.com/problems/triton-gelu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement exact GELU activation in Triton with device error-function math and masked contiguous tiles. |
 | [L2 Vector Norm](https://www.tensortonic.com/problems/triton-l2-norm?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute a Triton L2 vector norm with tiled sum-of-squares reduction, atomic accumulation, and masked tail lanes. |
